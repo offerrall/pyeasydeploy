@@ -31,7 +31,7 @@ classifiers = [
 
 dependencies = [
     "fabric>=3.0.0",
-    "pytypehint==1.2.3",
+    "pytypehint>=1.3,<2",
 ]
 
 [project.urls]

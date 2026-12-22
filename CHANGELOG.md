@@ -1,5 +1,12 @@
 # Changelog
 
+## 2.0.1 - 2026-12-22
+
+### Changed
+
+- `pytypehint` is accepted from 1.3 up to, not including, 2.0, instead of one
+  exact version, so this library installs next to others that use it.
+
 ## 2.0.0 - 2026-11-08
 
 A new library under the same name. The server only needs SSH and systemd: the deploy

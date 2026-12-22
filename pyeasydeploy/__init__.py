@@ -1,4 +1,4 @@
-__version__ = "2.0.0"
+__version__ = "2.0.1"
 
 from .models import App, Key, Password, Python, Release, Server, Uv
 from .connection import fabric_connection
